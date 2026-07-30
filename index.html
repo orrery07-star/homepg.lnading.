@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사단법인 부산심장장애인협회</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Pretendard', sans-serif; }
+    </style>
+</head>
+<body class="bg-blue-50/30 text-slate-800">
+
+    <nav class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-blue-600">부산심장장애인협회</h1>
+            <ul class="hidden md:flex space-x-8 text-sm font-semibold text-slate-600">
+                <li><a href="#" class="hover:text-blue-600 transition">협회소개</a></li>
+                <li><a href="#" class="hover:text-blue-600 transition">주요사업</a></li>
+                <li><a href="#" class="hover:text-blue-600 transition">자료실</a></li>
+                <li><a href="#" class="hover:text-blue-600 transition">후원안내</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="py-20 relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <span class="text-blue-500 font-bold mb-4 block tracking-wide">함께 만드는 건강한 내일</span>
+                <h2 class="text-4xl md:text-6xl font-bold mb-6 text-slate-900 leading-tight">심장장애인의<br>따뜻한 동행</h2>
+                <p class="text-lg mb-8 text-slate-600 leading-relaxed">사단법인 부산심장장애인협회는<br>심장장애인의 권익 보호와 재활 복지 증진을 위해 앞장섭니다.</p>
+                <button class="bg-blue-600 text-white px-8 py-4 rounded-full font-bold shadow-lg shadow-blue-200 hover:bg-blue-700 transition">후원 참여하기</button>
+            </div>
+            
+            <div class="md:w-1/2 flex justify-center">
+                <div class="w-full max-w-[320px] aspect-square bg-white rounded-3xl shadow-xl flex flex-col items-center justify-center transform hover:scale-[1.02] transition duration-500 overflow-hidden relative border border-blue-100">
+                    <svg viewBox="0 0 24 24" class="w-32 h-32 mb-4 animate-pulse" fill="none">
+                        <path fill="url(#heartGradient)" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        <defs>
+                            <linearGradient id="heartGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#f87171" />
+                                <stop offset="100%" style="stop-color:#be123c" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <p class="text-blue-900 font-bold text-xl tracking-tight">심장을 지켜주세요</p>
+                    <div class="absolute -bottom-10 -right-10 w-32 h-32 bg-rose-100 rounded-full opacity-40 blur-2xl"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-20 max-w-6xl mx-auto px-4">
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-lg transition">
+                <h4 class="text-xl font-bold mb-4 text-blue-900">권익 보호</h4>
+                <p class="text-slate-600 leading-relaxed">심장장애인의 목소리를 대변하고 정책 개선을 위해 노력합니다.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-lg transition">
+                <h4 class="text-xl font-bold mb-4 text-blue-900">재활 복지</h4>
+                <p class="text-slate-600 leading-relaxed">일상 복귀를 위한 전문적인 재활 정보와 상담을 지원합니다.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-lg transition">
+                <h4 class="text-xl font-bold mb-4 text-blue-900">건강 교육</h4>
+                <p class="text-slate-600 leading-relaxed">심혈관 질환 예방 및 응급처치 교육을 활발히 수행합니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-800 text-slate-400 py-12">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p class="font-bold text-white mb-2">사단법인 부산심장장애인협회</p>
+            <p class="text-sm">부산광역시 장애인 복지 증진을 위한 든든한 파트너</p>
+            <p class="text-xs mt-6">© 2026 Busan Heart Association. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
